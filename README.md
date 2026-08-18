@@ -1,48 +1,43 @@
-# 🚀 Devanand Amrute - Portfolio
+# 🚀 Devanand Amrute | Portfolio
 
 Welcome to my personal portfolio website! 👋
 
 This portfolio showcases my skills, projects, and work in **Data Science, Artificial Intelligence, Machine Learning, and Data Analytics**.
 
+---
+
 ## 🌐 Live Portfolio
 
-Visit my portfolio website:
+🚀 **Visit my portfolio website:**
 
-https://ajaya23.github.io/Devanand-Amrute-Portfolio/
+[👉 Open My Portfolio](https://ajaya23.github.io/portfolio/)
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Computer Science & Engineering student specializing in **Data Science**. I am passionate about:
+I am a Computer Science & Engineering student specializing in **Data Science**. I am passionate about building intelligent systems, analyzing data, and developing practical technology solutions for real-world problems.
+
+My areas of interest include:
 
 - 🤖 Artificial Intelligence
 - 🧠 Machine Learning
 - 📊 Data Analytics
 - 🐍 Python Development
 - 📈 Data Visualization
-
-I enjoy building practical applications and intelligent systems that solve real-world problems.
-
----
-
-## 🛠️ Technologies Used
-
-- HTML5
-- CSS3
-- JavaScript
-- Font Awesome
-- Git & GitHub
+- 🌐 Web Development
 
 ---
 
 ## ✨ Portfolio Features
 
-- 🌌 Modern animated UI
+- 🎨 Modern and responsive UI
+- 🌌 Animated gradient background
 - 💎 Glassmorphism design
 - ⌨️ Typing animation
-- 📱 Fully responsive design
-- 📄 View and download resume
+- 📱 Mobile-friendly layout
+- 📄 View Resume
+- ⬇️ Download Resume
 - 🚀 Live project demos
 - 🐙 GitHub integration
 - 💼 LinkedIn integration
@@ -51,58 +46,87 @@ I enjoy building practical applications and intelligent systems that solve real-
 
 ---
 
+## 🛠️ Technologies Used
+
+This portfolio was built using:
+
+- HTML5
+- CSS3
+- JavaScript
+- Font Awesome
+- Google Fonts
+- Git
+- GitHub
+- GitHub Pages
+
+---
+
 # 📂 Featured Projects
 
 ## 🌱 AI Crop Recommendation System
 
-Machine learning-based application that recommends suitable crops based on soil nutrients and environmental conditions.
+A machine learning-based application that recommends suitable crops based on soil nutrients and environmental conditions.
 
-🔗 Live Demo: https://ai-crop-recommendation-system-aufheqlkukosafcrtcd5of.streamlit.app/
+### Technologies
+
+- Python
+- Machine Learning
+- Streamlit
+
+🔗 **Live Demo:**  
+[Open AI Crop Recommendation System](https://ai-crop-recommendation-system-aufheqlkukosafcrtcd5of.streamlit.app/)
 
 ---
 
 ## 📊 Student Performance Analysis
 
-Interactive dashboard for analyzing student performance and generating insights through data visualization.
+An interactive data analytics dashboard for analyzing student performance and generating meaningful insights through data visualization.
 
-🔗 Live Demo: https://student-performance-analysis-2mfmneci29yhh5whdhgjar.streamlit.app/
+### Technologies
+
+- Python
+- Pandas
+- Data Visualization
+- Streamlit
+
+🔗 **Live Demo:**  
+[Open Student Performance Analysis](https://student-performance-analysis-2mfmneci29yhh5whdhgjar.streamlit.app/)
 
 ---
 
 ## 🔐 UPI Fraud Detection
 
-Machine learning system designed to identify suspicious UPI transactions and detect potential fraudulent activities.
+A machine learning-based application designed to identify suspicious UPI transactions and detect potential fraudulent activities.
 
-🔗 Live Demo: https://yrw8qfmu2ylbsk6h4nut6r.streamlit.app/
-
----
-
-## 🧰 Skills
+### Technologies
 
 - Python
-- SQL
 - Machine Learning
-- Data Analytics
-- Power BI
-- Pandas
-- HTML & CSS
-- Git & GitHub
-- OpenCV
+- Random Forest
+- Streamlit
+
+🔗 **Live Demo:**  
+[Open UPI Fraud Detection](https://yrw8qfmu2ylbsk6h4nut6r.streamlit.app/)
 
 ---
 
-## 📬 Contact
+## 🧰 Technical Skills
 
-- 📧 Email: ajayamrute23@gmail.com
-- 🐙 GitHub: https://github.com/AjayA23
-- 💼 LinkedIn: https://www.linkedin.com/in/devanand-amrute
-
----
-
-## 📄 Resume
-
-You can view or download my resume directly from my portfolio website.
+| Category | Skills |
+|---|---|
+| Programming | Python, SQL, HTML, CSS, JavaScript |
+| Data Science | Pandas, Data Analytics, Data Visualization |
+| Machine Learning | Machine Learning, Random Forest |
+| Tools | Git, GitHub, Streamlit, Power BI |
+| Computer Vision | OpenCV |
 
 ---
 
-⭐ If you like this portfolio, feel free to star the repository!
+## 📁 Project Structure
+
+```text
+portfolio/
+│
+├── index.html
+├── resume.pdf
+└── README.md
